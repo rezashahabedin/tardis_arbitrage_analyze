@@ -6,29 +6,25 @@ import os
 
 fetchlist = {
     "binance": [
-        "btcusdt", "ethusdt", "xrpusdt",
-        "ltcusdt", "bchusdt", "adausdt", "dogeusdt", "vetusdt", "xlmusdt"
+        "ethusdt",
+        "ltcusdt", "vetusdt"
     ],
     "coinbase": [
-        "BTC-USD", "ETH-USD", "XRP-USD",
-        "LTC-USD", "BCH-USD", "ADA-USD", "DOGE-USD", "VET-USD", "XLM-USD"
+        "ETH-USD",
+        "LTC-USD", "VET-USD"
     ],
     "kucoin": [
-        "BTC-USDT", "ETH-USDT", "XRP-USDT",
-        "LTC-USDT", "BCH-USDT", "ADA-USDT", "DOGE-USDT", "VET-USDT", "XLM-USDT"
+        "ETH-USDT",
+        "LTC-USDT","VET-USDT"
     ]
 }
 
 TRANSFER_FEES = {
-    'BTC': 1e-11,   
+ 
     'ETH': 1e-9,    
-    'XRP': 1e-7,    
     'LTC': 1e-8,
-    'BCH': 1e-8,
-    'ADA': 1e-7,
-    'DOGE': 1e-6,
     'VET': 1e-6,
-    'XLM': 1e-6
+
 }
 
 SYMBOL_MAP = {
@@ -177,7 +173,7 @@ if __name__ == "__main__":
         print("All data already available")
 
 
-    coins = ['ETH', 'LTC', 'BCH', 'ADA', 'DOGE', 'VET', 'XLM']
+    coins = ['ETH', 'LTC', 'VET']
     # coins = ['LTC', 'BCH', 'ADA', 'DOGE']
     for coin in coins:
         find_arbitrage_opportunities(coin)
