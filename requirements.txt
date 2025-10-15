@@ -1,0 +1,4 @@
+tardis-dev
+pandas
+requests
+tardis-client
