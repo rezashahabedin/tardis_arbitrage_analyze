@@ -23,7 +23,7 @@ python3 Arbitrage_cal.py
 
 
 Bonus!
-How i found the codes:
+🍟How i found the coins:
 
 
 first i extracted the ticker list from all exchenges, to find out the best oppertunities might be available on different exchenges
